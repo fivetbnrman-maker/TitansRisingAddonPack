@@ -1,0 +1,21 @@
+modLoader="lowcodefml"
+showAsResourcePack = false
+loaderVersion="[47,)"
+license="All Rights Reserved"
+
+[[mods]]
+modId="trap"
+version="1.0.0"
+logoFile = "logo.png"
+logoBlur = false
+displayName="Titan's Rising - Addon Pack"
+description='''
+This Addon Pack for Palladium is for FiveTBNRman's Minecraft 1.20.1 Palladium Roleplay, "Titan's Rising".
+'''
+
+[[dependencies.trap]]
+modId = "palladium"
+mandatory = true
+versionRange = "[4.4.1,)"
+ordering = "NONE"
+side = "BOTH"

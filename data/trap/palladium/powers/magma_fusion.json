@@ -1,0 +1,37 @@
+{
+    "name": "magma_fusion",
+    "persistent_data": true,
+    "background": "minecraft:textures/block/white_wool.png",
+    "icon": "minecraft:wither_skeleton_skull",
+    "gui_display_type": "list",
+    "abilities": {
+        "fire_blast": {
+            "type": "palladium:energy_beam",
+            "icon": "minecraft:blaze_rod",
+            "bar_color": "orange",
+            "list_index": 0,
+            "gui_position": "null",
+            "energy_beam": "example:energy_beam",
+            "damage_type": "null",
+            "damage": 7,
+            "max_distance": 10,
+            "speed": 1,
+            "set_on_fire_seconds": 0,
+            "cause_fire": true,
+            "smelt_blocks": true,
+            "commands_on_block_hit": [],
+            "commands_on_entity_hit": [],
+            "conditions": {
+                "enabling": [
+                                        {
+                                            "type": "palladium:held",
+                                            "cooldown": 500,
+                                            "key_type": "key_bind",
+                                            "needs_empty_hand": false
+                                        }
+                ],
+                "unlocking": []
+            }
+        }
+    }
+}

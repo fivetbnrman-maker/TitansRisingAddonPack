@@ -1,0 +1,13 @@
+{
+    "pack": {
+        "id": "trap",
+        "pack_format": 15,
+        "description": "This Addon Pack for Palladium is for FiveTBNRman's Minecraft 1.20.1 Palladium Roleplay, \"Titan's Rising\".",
+        "version": "1.0.0"
+    },
+    "dependencies": {
+        "common": {},
+        "fabric": {},
+        "forge": {}
+    }
+}
