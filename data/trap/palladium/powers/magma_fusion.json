@@ -16,7 +16,7 @@
             "damage": 7,
             "max_distance": 10,
             "speed": 1,
-            "set_on_fire_seconds": 0,
+            "set_on_fire_seconds": 5,
             "cause_fire": true,
             "smelt_blocks": true,
             "commands_on_block_hit": [],
@@ -27,7 +27,7 @@
                                             "type": "palladium:held",
                                             "cooldown": 500,
                                             "key_type": "key_bind",
-                                            "needs_empty_hand": false
+                                            "needs_empty_hand": true
                                         }
                 ],
                 "unlocking": []
